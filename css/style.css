@@ -1,0 +1,21 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: black;
+  color: white;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+.hero {
+  text-align: center;
+  margin-top: 150px;
+}
+.btn {
+  background: orange;
+  padding: 10px 20px;
+  color: black;
+  text-decoration: none;
+}
